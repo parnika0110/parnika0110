@@ -1,60 +1,60 @@
-# Hi, I'm Parnika S M
+<a href="https://parnika-sm.vercel.app/"><img src="assets/header.svg" width="100%" alt="Parnika S M — I make curious ideas work. Software engineering, full-stack development, practical AI. Open to software engineering internships and entry-level roles."></a>
 
-I like taking ideas from **"what if?"** to **"it works."**
+<p align="center">
+  <a href="https://parnika-sm.vercel.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/parnika-s-m/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>&nbsp;
+  <a href="https://leetcode.com/u/parnika_sm/"><img src="assets/btn-leetcode.svg" height="46" alt="LeetCode"></a>&nbsp;
+  <a href="https://www.postcrossing.com/user/PARNIKA"><img src="assets/btn-postcrossing.svg" height="46" alt="Postcrossing"></a>
+</p>
 
-I'm a final-year Computer Science Engineering student at Jyothy Institute of Technology, Bengaluru. I build full-stack products, dependable backends and practical AI tools, and most of what I know I've learned by building.
+<p align="center">I like taking ideas from <b>“what if?”</b> to <b>“it works.”</b><br>
+Final-year Computer Science Engineering student at Jyothy Institute of Technology, Bengaluru, building full-stack products, dependable backends and practical AI tools.</p>
 
-**[Portfolio](https://parnika-sm.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/parnika-s-m/) · [LeetCode](https://leetcode.com/u/parnika_sm/)
+<img src="assets/proof.svg" width="100%" alt="Highlights: demoed OPPY at D-Day, Bengaluru Tech Week 2026; selected as 1 of 52 builders from 300+ applicants; B.E. CSE 2023–27 with CGPA 9.32; 200+ LeetCode problems solved.">
 
-> Open to software engineering internships and entry-level opportunities.
+## Featured work
 
-## Highlights
+<a href="https://github.com/parnika0110/oppy"><img src="assets/cards/01-oppy.svg" width="100%" alt="OPPY — AI opportunity discovery platform. Live. Built with Next.js 15, React 19, TypeScript, MongoDB, AWS Lambda, Sarvam AI and OpenAI."></a>
 
-- **Demoed OPPY at D-Day, Bengaluru Tech Week 2026.** I was one of five builders chosen to demo from AI & Weekends' Back to School cohort, which selected 52 builders from 300+ applicants.
-- **B.E. Computer Science & Engineering**, Jyothy Institute of Technology (2023–2027), CGPA **9.32**.
-- **200+ LeetCode problems** solved in Python.
-- **Certifications:**
-  - Oracle Certified Foundations Associate (Agentic AI)
-  - Google Cloud Gen AI Academy APAC
-  - Google Cloud Computing Foundations
-  - SAP Technology Consultant Professional Certificate (Coursera)
+<p align="center">
+  <a href="https://github.com/parnika0110/mediassist"><img src="assets/cards/02-mediassist.svg" width="49%" alt="MediAssist — AI healthcare platform, final-year project in progress. Flutter, Firebase, Python, FastAPI, PaddleOCR, OpenCV."></a>
+  <a href="https://github.com/parnika0110/Gesture_App"><img src="assets/cards/03-gesture.svg" width="49%" alt="Gesture Controlled Infotainment System — team project. Python, MediaPipe, OpenCV, JavaScript, Leaflet."></a>
+  <a href="https://github.com/parnika0110/imperial-wheels"><img src="assets/cards/04-imperial-wheels.svg" width="49%" alt="Imperial Wheels — full-stack MERN rental platform, team project. MongoDB, Express.js, React, Node.js, JWT, Resend."></a>
+  <a href="https://github.com/parnika0110/metro-fare-calculator"><img src="assets/cards/05-metro.svg" width="49%" alt="Metro Fare Calculator — Bengaluru Metro route and fare planner. JavaScript, Node.js, Express.js, MongoDB."></a>
+  <a href="https://github.com/parnika0110/CampusPortal"><img src="assets/cards/06-campusportal.svg" width="49%" alt="CampusPortal — campus management platform. PHP, MySQL, HTML, CSS, JavaScript."></a>
+  <a href="https://github.com/parnika0110/recipe-app"><img src="assets/cards/07-khana-kreation.svg" width="49%" alt="Khana Kreation — AI recipe app. Live. Next.js 16, React 19, Prisma, PostgreSQL, NextAuth, Gemini."></a>
+</p>
 
-## Featured projects
-
-| Project | What it is | Built with | Links |
-| --- | --- | --- | --- |
-| **OPPY** | An AI-powered platform that helps students and early-career users discover, save and track opportunities. Live and deployed. | Next.js 15, React 19, TypeScript, MongoDB, AWS Lambda, Sarvam AI, OpenAI | [Live](https://myoppy.xyz/) · [Code](https://github.com/parnika0110/oppy) |
-| **MediAssist** | An AI-assisted healthcare platform for prescriptions, medication and doctor appointments. My final-year major project, in progress. | Flutter, Firebase, Python, FastAPI, PaddleOCR, OpenCV | [Code](https://github.com/parnika0110/mediassist) |
-| **Gesture Controlled Infotainment System** | A touch-free dashboard driven by real-time hand-gesture recognition. Team mini-project. | Python, MediaPipe, OpenCV, JavaScript, Leaflet | [Code](https://github.com/parnika0110/Gesture_App) |
-| **Khana Kreation** | Turns the ingredients you have into personalised recipes with Google Gemini. You can save, rate and comment on them. | Next.js 16, React 19, Prisma, PostgreSQL, NextAuth, Google Gemini | [Live](https://khanakreation.vercel.app/) · [Code](https://github.com/parnika0110/recipe-app) |
-| **Imperial Wheels** | A MERN car and bike rental platform with JWT sign-in, admin-approved bookings and automated status emails. Team project. | MongoDB, Express.js, React, Node.js, JWT, Resend | [Code](https://github.com/parnika0110/imperial-wheels) |
-| **Metro Fare Calculator** | A Bengaluru Metro planner with graph-based routes and fares by time, holiday and ticket type, including Smart Card and NCMC discounts. | JavaScript, Node.js, Express.js, MongoDB | [Code](https://github.com/parnika0110/metro-fare-calculator) |
-| **CampusPortal** | A campus portal with role-based dashboards for courses, grades, attendance and assignments. | PHP, MySQL, HTML, CSS, JavaScript | [Code](https://github.com/parnika0110/CampusPortal) |
+<p align="center"><sub>Try them live: <a href="https://myoppy.xyz/">myoppy.xyz</a> · <a href="https://khanakreation.vercel.app/">khanakreation.vercel.app</a> · more in the <a href="https://parnika-sm.vercel.app/">portfolio</a></sub></p>
 
 ## Toolkit
 
-**Languages:** Python, Java, JavaScript, C, C++, Dart, SQL  
-**Frontend:** React, Next.js, HTML, CSS, Tailwind CSS, Flutter  
-**Backend:** Node.js, Express.js, REST APIs, JWT authentication  
-**Databases & cloud:** MongoDB, MySQL, Firebase, Cloud Firestore, AWS Amplify, AWS Lambda  
-**AI/ML & computer vision:** machine learning, artificial neural networks, Sarvam AI, OCR, MediaPipe, OpenCV  
-**Tools:** Git, GitHub, VS Code, Postman, Docker, Vercel, GitHub Pages
+<img src="assets/toolkit.svg" width="100%" alt="Toolkit — Languages: Python, Java, JavaScript, C, C++, Dart, SQL. Frontend: React, Next.js, HTML, CSS, Tailwind CSS, Flutter. Backend: Node.js, Express.js, REST APIs, JWT auth. Databases and cloud: MongoDB, MySQL, Firebase, Cloud Firestore, AWS Amplify, AWS Lambda. AI/ML and vision: machine learning, neural networks, Sarvam AI, OCR, MediaPipe, OpenCV. Developer tools: Git, GitHub, VS Code, Postman, Docker, Vercel, GitHub Pages.">
 
-## Virtual experience
+## Now
 
-These are job simulations on Forage, completed in June 2026. They are not employment.
+<img src="assets/now.svg" width="100%" alt="Now: building MediAssist and connecting its prescription-OCR service to the app; practising data structures and algorithms (200+ LeetCode problems); looking for software engineering internships and entry-level roles.">
 
-- **JPMorgan Chase & Co.** (software engineering): built backend components with Kafka, an H2 database and REST APIs.
-- **Commonwealth Bank** (software engineering): enhanced a .NET backend and a React/Redux frontend, using testing and pull-request workflows.
+<details>
+<summary><b>Credentials</b>: Oracle · Google Cloud · SAP</summary>
+<br>
+
+- Oracle Certified Foundations Associate (Agentic AI), 2026
+- Google Cloud Gen AI Academy APAC, cohort 2, completed July 2026
+- Google Cloud Computing Foundations (Credly)
+- SAP Technology Consultant Professional Certificate (Coursera), completed August 2026
+
+</details>
+
+<details>
+<summary><b>Virtual experience</b>: Forage job simulations, June 2026 (not employment)</summary>
+<br>
+
+- **JPMorgan Chase & Co.** (software engineering): backend components with Kafka, an H2 database and REST APIs.
+- **Commonwealth Bank** (software engineering): enhanced a .NET backend and a React/Redux frontend, with testing and pull-request workflows.
 - **Wells Fargo** (software engineering): designed and implemented a data model for a banking application.
 - **Deloitte** (data analytics): data analysis and forensic technology tasks.
 
-## Currently
+</details>
 
-- Building **MediAssist** and connecting its prescription-OCR service to the app
-- Practising data structures and algorithms
-- Looking for software engineering internships and entry-level roles
-
-## Beyond code
-
-[Postcrossing](https://www.postcrossing.com/user/PARNIKA), philately, journaling, badminton and photography.
+<p align="center"><sub>Off the keyboard: Postcrossing · philately · journaling · badminton · photography</sub></p>
